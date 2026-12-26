@@ -13,6 +13,7 @@
   <a href="https://im.codes"><img src="https://img.shields.io/badge/Powered%20by-IM.codes-38bdf8?style=flat-square" alt="Powered by IM.codes" /></a>
   <a href="https://github.com/im4codes/imcodes"><img src="https://img.shields.io/badge/Runtime-im4codes%2Fimcodes%20(BSL%201.1)-6366f1?style=flat-square" alt="Runtime License" /></a>
   <a href="https://aikvm.net"><img src="https://img.shields.io/badge/Companion-AIKVM.net%20BIOS%20KVM-34d399?style=flat-square" alt="AIKVM.net Companion" /></a>
+  <a href="https://github.com/im4codes/remote-computer-use"><img src="https://img.shields.io/badge/RCU-Remote%20Computer%20Use-22d3ee?style=flat-square" alt="Remote Computer Use (RCU)" /></a>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 
 ---
 
-**AIDesk** ([**AIDesk.to**](https://aidesk.to)) — встроенный удалённый рабочий стол платформы [**IM.codes**](https://im.codes) для **Windows, macOS и Linux** в **4K без ограничения скорости**. Работает без белого IP, VPN и проброса портов из браузера, десктоп-приложения, iPad, смартфона и напрямую из ИИ-агентов (**Computer Use / `OCU`**). В паре с [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox`) даёт двухуровневый контроль: **4K рабочий стол (ОС) + аппаратный IP-KVM (BIOS)**.
+**AIDesk** ([**AIDesk.to**](https://aidesk.to)) — встроенный удалённый рабочий стол платформы [**IM.codes**](https://im.codes) для **Windows, macOS и Linux** в **4K без ограничения скорости**. Работает без белого IP, VPN и проброса портов из браузера, десктоп-приложения, iPad, смартфона и напрямую из ИИ-агентов (**[RCU (Remote Computer Use)](https://github.com/im4codes/remote-computer-use)**). В паре с [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox`) даёт двухуровневый контроль: **4K рабочий стол (ОС) + аппаратный IP-KVM (BIOS)**.
 
 > **Портальный репозиторий:** документация и статический лендинг AIDesk. Код среды выполнения находится в [`im4codes/imcodes`](https://github.com/im4codes/imcodes) (`Source-available (BSL 1.1)`).
 
@@ -51,7 +52,7 @@
 - **Без белого IP, VPN и проброса портов:** быстрое подключение из любой сети.
 - **Мультихост-стена рабочих столов:** одновременный просмотр и переключение до **16** экранов.
 - **Любые устройства:** Web, Desktop, iPad, iPhone / Android.
-- **Управление для ИИ-агентов (`OCU`):** нативная интеграция с агентами.
+- **Управление для ИИ-агентов ([RCU](https://github.com/im4codes/remote-computer-use)):** нативная интеграция с агентами.
 - **Двухуровневая связка с AIKVM (`AIDesk × AIKVM`):** используйте [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox` IP-KVM уровня BIOS: нативный захват `1080p`/`720p` до **60Hz**, WebRTC P2P/TURN, статический `libjpeg-turbo` NEON, виртуальные ISO и питание ATX).
 
 ## Официальные загрузки

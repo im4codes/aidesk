@@ -13,6 +13,7 @@
   <a href="https://im.codes"><img src="https://img.shields.io/badge/Powered%20by-IM.codes-38bdf8?style=flat-square" alt="Powered by IM.codes" /></a>
   <a href="https://github.com/im4codes/imcodes"><img src="https://img.shields.io/badge/Runtime-im4codes%2Fimcodes%20(BSL%201.1)-6366f1?style=flat-square" alt="Runtime License" /></a>
   <a href="https://aikvm.net"><img src="https://img.shields.io/badge/Companion-AIKVM.net%20BIOS%20KVM-34d399?style=flat-square" alt="AIKVM.net Companion" /></a>
+  <a href="https://github.com/im4codes/remote-computer-use"><img src="https://img.shields.io/badge/RCU-Remote%20Computer%20Use-22d3ee?style=flat-square" alt="Remote Computer Use (RCU)" /></a>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 
 ---
 
-**AIDesk** ([**AIDesk.to**](https://aidesk.to)) is the built-in remote desktop and controlled-node layer of [**IM.codes**](https://im.codes). Control **Windows**, **macOS**, and **Linux** machines at **4K with no bandwidth throttling**, no public IP, no VPN, and no port forwarding — from any browser, desktop app, iPad, or iPhone, and directly from AI coding agents via **Computer Use (`OCU`)**. Pair it with [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox`) for a full **OS-level + BIOS-level** two-layer control stack.
+**AIDesk** ([**AIDesk.to**](https://aidesk.to)) is the built-in remote desktop and controlled-node layer of [**IM.codes**](https://im.codes). Control **Windows**, **macOS**, and **Linux** machines at **4K with no bandwidth throttling**, no public IP, no VPN, and no port forwarding — from any browser, desktop app, iPad, or iPhone, and directly from AI coding agents via **[RCU (Remote Computer Use)](https://github.com/im4codes/remote-computer-use)**. Pair it with [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox`) for a full **OS-level + BIOS-level** two-layer control stack.
 
 > **Portal Repository:** Documentation and landing page for AIDesk. Runtime code lives in [`im4codes/imcodes`](https://github.com/im4codes/imcodes) (`Source-available (BSL 1.1)`).
 
@@ -53,7 +54,7 @@
 - **No Public IP, VPN, or Port Forwarding:** Outbound NAT traversal lets you reach office, lab, and home machines anywhere.
 - **Multi-Host Desktop Wall:** Monitor and switch across up to **16** live desktops side by side inside `aiDesk.to Desktop Wall`.
 - **Cross-Device Access:** Control your fleet from **Web**, **Desktop App**, **iPad**, and **iPhone / Android**.
-- **Built for AI Agents (`OCU`):** Share controlled nodes with AI coding agents for GUI inspection, clicks, keyboard input, and verification workflows.
+- **Built for AI Agents ([RCU](https://github.com/im4codes/remote-computer-use)):** Share controlled nodes with AI coding agents for GUI inspection, clicks, keyboard input, and verification workflows.
 - **Two-Layer Pairing with AIKVM (`AIDesk × AIKVM`):** Combine **AIDesk** (OS-level 4K desktop &amp; controlled nodes) with [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox` BIOS-level IP-KVM: up to **60Hz** native `1080p`/`720p` capture, WebRTC P2P/TURN, static `libjpeg-turbo` NEON, virtual ISO media, and ATX power control) for full coverage from UEFI boot to desktop automation.
 
 ## Official Downloads
@@ -87,5 +88,6 @@ See [NOTICE.md](./NOTICE.md) and [LICENSE](./LICENSE) for repository scope and l
   <a href="https://aikvm.net">AIKVM.net</a> ·
   <a href="https://github.com/im4codes/imcodes">Main Repo</a> ·
   <a href="https://github.com/im4codes/aidesk">im4codes/aidesk</a> ·
-  <a href="https://github.com/im4codes/aikvm">im4codes/aikvm</a>
+  <a href="https://github.com/im4codes/aikvm">im4codes/aikvm</a> ·
+  <a href="https://github.com/im4codes/remote-computer-use">im4codes/remote-computer-use</a>
 </p>

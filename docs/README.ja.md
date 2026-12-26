@@ -13,6 +13,7 @@
   <a href="https://im.codes"><img src="https://img.shields.io/badge/Powered%20by-IM.codes-38bdf8?style=flat-square" alt="Powered by IM.codes" /></a>
   <a href="https://github.com/im4codes/imcodes"><img src="https://img.shields.io/badge/Runtime-im4codes%2Fimcodes%20(BSL%201.1)-6366f1?style=flat-square" alt="Runtime License" /></a>
   <a href="https://aikvm.net"><img src="https://img.shields.io/badge/Companion-AIKVM.net%20BIOS%20KVM-34d399?style=flat-square" alt="AIKVM.net Companion" /></a>
+  <a href="https://github.com/im4codes/remote-computer-use"><img src="https://img.shields.io/badge/RCU-Remote%20Computer%20Use-22d3ee?style=flat-square" alt="Remote Computer Use (RCU)" /></a>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 
 ---
 
-**AIDesk**（[**AIDesk.to**](https://aidesk.to)）は [**IM.codes**](https://im.codes) に内蔵されたクロスプラットフォーム（**Windows / macOS / Linux**）の無料・帯域無制限 **4K リモートデスクトップ**です。パブリック IP・VPN・ポート開放不要で、ブラウザ / デスクトップ / iPad / スマホから、また **AI Computer Use（`OCU`）**経由で AI エージェントから操作できます。[**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm))（`~$15 AIKVMbox`）との併用で **OS 層 4K リモートデスクトップ + BIOS 層ハードウェア IP-KVM** の二層制御を実現します。
+**AIDesk**（[**AIDesk.to**](https://aidesk.to)）は [**IM.codes**](https://im.codes) に内蔵されたクロスプラットフォーム（**Windows / macOS / Linux**）の無料・帯域無制限 **4K リモートデスクトップ**です。パブリック IP・VPN・ポート開放不要で、ブラウザ / デスクトップ / iPad / スマホから、また **AI [RCU (Remote Computer Use)](https://github.com/im4codes/remote-computer-use)**経由で AI エージェントから操作できます。[**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm))（`~$15 AIKVMbox`）との併用で **OS 層 4K リモートデスクトップ + BIOS 層ハードウェア IP-KVM** の二層制御を実現します。
 
 > **リポジトリ構成:** ドキュメントおよびランディングページ専用ポータルです。ランタイムコードは [`im4codes/imcodes`](https://github.com/im4codes/imcodes)（`Source-available (BSL 1.1)`）にあります。
 
@@ -51,7 +52,7 @@
 - **パブリック IP / VPN / ポート開放不要:** どこからでも安全に接続。
 - **マルチホスト・デスクトップウォール:** 最大 **16** 台の画面を同時に監視・切替。
 - **マルチデバイス対応:** Web / デスクトップ / iPad / iPhone / Android。
-- **AI エージェント対応（`OCU`）:** GUI 確認や操作自動化と連携。
+- **AI エージェント対応（[RCU](https://github.com/im4codes/remote-computer-use)）:** GUI 確認や操作自動化と連携。
 - **AIKVM との二層連携（`AIDesk × AIKVM`）:** [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm))（`~$15 AIKVMbox` BIOS 級 IP-KVM：最大 **60Hz** 原生 `1080p`/`720p` キャプチャ、WebRTC P2P/TURN、静的 `libjpeg-turbo` NEON、仮想 ISO、ATX 電源制御）と併用し、起動前からデスクトップまでカバー。
 
 ## 公式ダウンロード

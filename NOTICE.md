@@ -9,6 +9,7 @@ The AIDesk runtime, desktop bundles, and server infrastructure live in the main 
 - **IM.codes Main Repository**: <https://github.com/im4codes/imcodes> (Business Source License 1.1 / BSL 1.1)
 - **Website**: <https://im.codes>
 - **Companion BIOS-level IP-KVM**: **AIKVM** — <https://github.com/im4codes/aikvm>
+- **Remote Computer Use (RCU) Portal**: <https://github.com/im4codes/remote-computer-use>
 
 No BSL 1.1 runtime source code, GPL code, or AGPL code is copied into this repository.
 

@@ -13,6 +13,7 @@
   <a href="https://im.codes"><img src="https://img.shields.io/badge/Powered%20by-IM.codes-38bdf8?style=flat-square" alt="Powered by IM.codes" /></a>
   <a href="https://github.com/im4codes/imcodes"><img src="https://img.shields.io/badge/Runtime-im4codes%2Fimcodes%20(BSL%201.1)-6366f1?style=flat-square" alt="Runtime License" /></a>
   <a href="https://aikvm.net"><img src="https://img.shields.io/badge/Companion-AIKVM.net%20BIOS%20KVM-34d399?style=flat-square" alt="AIKVM.net Companion" /></a>
+  <a href="https://github.com/im4codes/remote-computer-use"><img src="https://img.shields.io/badge/RCU-Remote%20Computer%20Use-22d3ee?style=flat-square" alt="Remote Computer Use (RCU)" /></a>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 
 ---
 
-**AIDesk**（[**AIDesk.to**](https://aidesk.to)）內建於 [**IM.codes**](https://im.codes)，提供跨 **Windows / macOS / Linux** 的免費、不限速 **4K 遠端桌面**與受控節點管理。無需公網 IP、VPN 或連接埠轉發，即可透過瀏覽器、桌面端、iPad 與手機隨時操控，並與 **AI Computer Use（`OCU`）**整合；可搭配 [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm))（`~$15 AIKVMbox`）構成 **OS 層 4K 遠桌 + BIOS 層硬體 IP-KVM** 雙層全鏈路控制。
+**AIDesk**（[**AIDesk.to**](https://aidesk.to)）內建於 [**IM.codes**](https://im.codes)，提供跨 **Windows / macOS / Linux** 的免費、不限速 **4K 遠端桌面**與受控節點管理。無需公網 IP、VPN 或連接埠轉發，即可透過瀏覽器、桌面端、iPad 與手機隨時操控，並與 **AI [RCU (Remote Computer Use)](https://github.com/im4codes/remote-computer-use)**整合；可搭配 [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm))（`~$15 AIKVMbox`）構成 **OS 層 4K 遠桌 + BIOS 層硬體 IP-KVM** 雙層全鏈路控制。
 
 > **倉庫說明：** 本倉為 AIDesk 的文件與落地頁入口倉。執行期程式碼位於 [`im4codes/imcodes`](https://github.com/im4codes/imcodes)（`Source-available (BSL 1.1)`）。
 
@@ -51,7 +52,7 @@
 - **無需公網 IP / VPN / 連接埠轉發：** 開箱即用跨網存取。
 - **多主機桌面牆：** 同時監控與切換最多 **16** 台主機畫面。
 - **全裝置支援：** Web、桌面用戶端、iPad、iPhone / Android。
-- **AI 代理原生控制（`OCU`）：** 支援 AI 代理進行介面檢視與自動化操作。
+- **AI 代理原生控制（[RCU](https://github.com/im4codes/remote-computer-use)）：** 支援 AI 代理進行介面檢視與自動化操作。
 - **與 AIKVM 雙層協同（`AIDesk × AIKVM`）：** 搭配 [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm))（`~$15 AIKVMbox` BIOS 級 IP-KVM：最高 **60Hz** 原生 `1080p`/`720p` 擷取、WebRTC P2P/TURN、靜態 `libjpeg-turbo` NEON、虛擬 ISO 與 ATX 電源控制），覆蓋開機前 UEFI/BIOS 到桌面自動化。
 
 ## 官方下載

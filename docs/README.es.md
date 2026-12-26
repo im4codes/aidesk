@@ -13,6 +13,7 @@
   <a href="https://im.codes"><img src="https://img.shields.io/badge/Powered%20by-IM.codes-38bdf8?style=flat-square" alt="Powered by IM.codes" /></a>
   <a href="https://github.com/im4codes/imcodes"><img src="https://img.shields.io/badge/Runtime-im4codes%2Fimcodes%20(BSL%201.1)-6366f1?style=flat-square" alt="Runtime License" /></a>
   <a href="https://aikvm.net"><img src="https://img.shields.io/badge/Companion-AIKVM.net%20BIOS%20KVM-34d399?style=flat-square" alt="AIKVM.net Companion" /></a>
+  <a href="https://github.com/im4codes/remote-computer-use"><img src="https://img.shields.io/badge/RCU-Remote%20Computer%20Use-22d3ee?style=flat-square" alt="Remote Computer Use (RCU)" /></a>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 
 ---
 
-**AIDesk** ([**AIDesk.to**](https://aidesk.to)) es el escritorio remoto integrado en [**IM.codes**](https://im.codes) para **Windows, macOS y Linux** en **4K sin límites de ancho de banda**. Funciona sin IP pública, VPN ni redirección de puertos desde navegador, escritorio, iPad, móvil y agentes de IA (**Computer Use / `OCU`**). Combínalo con [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox`) para control integral de doble capa: **escritorio 4K (SO) + IP-KVM por hardware (BIOS)**.
+**AIDesk** ([**AIDesk.to**](https://aidesk.to)) es el escritorio remoto integrado en [**IM.codes**](https://im.codes) para **Windows, macOS y Linux** en **4K sin límites de ancho de banda**. Funciona sin IP pública, VPN ni redirección de puertos desde navegador, escritorio, iPad, móvil y agentes de IA (**[RCU (Remote Computer Use)](https://github.com/im4codes/remote-computer-use)**). Combínalo con [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox`) para control integral de doble capa: **escritorio 4K (SO) + IP-KVM por hardware (BIOS)**.
 
 > **Repositorio portal:** Documentación y landing estática de AIDesk. El código de ejecución vive en [`im4codes/imcodes`](https://github.com/im4codes/imcodes) (`Source-available (BSL 1.1)`).
 
@@ -51,7 +52,7 @@
 - **Sin IP pública, VPN ni puertos abiertos:** Acceso directo desde cualquier red.
 - **Muro multi-host de escritorios:** Supervisa hasta **16** escritorios en vivo simultáneamente.
 - **Acceso multidispositivo:** Web, App de escritorio, iPad y iPhone / Android.
-- **Control nativo por IA (`OCU`):** Integrado con agentes de programación.
+- **Control nativo por IA ([RCU](https://github.com/im4codes/remote-computer-use)):** Integrado con agentes de programación.
 - **Doble capa con AIKVM (`AIDesk × AIKVM`):** Combina AIDesk con [**AIKVM / AIKVM.net**](https://aikvm.net) ([`im4codes/aikvm`](https://github.com/im4codes/aikvm)) (`~$15 AIKVMbox` IP-KVM a nivel BIOS: captura nativa `1080p`/`720p` hasta **60Hz**, WebRTC P2P/TURN, `libjpeg-turbo` NEON estático, ISO virtual y energía ATX).
 
 ## Descargas oficiales
